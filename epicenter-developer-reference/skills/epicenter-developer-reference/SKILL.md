@@ -11,4 +11,4 @@ For the published v3 or v4 API on forio.com, find the service with `encyclopedia
 
 When the library tools are available, search for the method with `library_grep` and read its implementation with `library_read`. Use the project's installed `epicenter-libs` release. If the question concerns `latest`, use the returned `source.commit` to pin follow-up reads.
 
-Use the published contract to describe an endpoint, the tagged client source to explain how that release calls it, and an observed request and response to explain what happened on a particular call. If a list is incomplete, follow `next` and check `omitted` before drawing conclusions about what is available. For walkthroughs, see [Forio's developer guides](https://docs.forio.com/).
+Use the published contract to describe an endpoint, the tagged client source to explain how that release calls it, and an observed request and response to explain what happened on a particular call. If a list is incomplete, follow `next` and check `omitted` before drawing conclusions about what is available. For walkthroughs, see [Forio's developer guides](https://docs.forio.com/llms.txt).
