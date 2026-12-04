@@ -1,11 +1,11 @@
 {
-  "name": "forio-epicenter",
+  "name": "forio-ai-plugins",
   "plugins": [
     {
-      "name": "epicenter",
+      "name": "epicenter-developer-reference",
       "source": {
         "source": "local",
-        "path": "./epicenter"
+        "path": "./epicenter-developer-reference"
       },
       "policy": {
         "installation": "AVAILABLE",

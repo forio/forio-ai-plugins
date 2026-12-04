@@ -1,12 +1,12 @@
 {
-  "name": "forio-epicenter",
+  "name": "forio-ai-plugins",
   "owner": {
     "name": "Forio"
   },
   "plugins": [
     {
-      "name": "epicenter",
-      "source": "./epicenter"
+      "name": "epicenter-developer-reference",
+      "source": "./epicenter-developer-reference"
     }
   ]
 }
