@@ -1,0 +1,12 @@
+{
+  "name": "forio-epicenter",
+  "owner": {
+    "name": "Forio"
+  },
+  "plugins": [
+    {
+      "name": "epicenter",
+      "source": "./epicenter"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "epicenter",
+  "version": "0.0.1",
+  "description": "Epicenter developer tools",
+  "author": {
+    "name": "Forio"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
